@@ -1,6 +1,5 @@
 # AI-Crop-Recommendation
 
-# AI Crop Recommendation — Hugging Face Ready
 
 End-to-end project to **train from scratch**, **evaluate**, and **publish to the Hugging Face Hub**, plus a **Gradio app** that loads the model from the Hub.
 
@@ -86,4 +85,5 @@ Only provided keys are remapped; others keep defaults.
 
 Good luck and happy farming! 🌾
 (Initial commit: AI Crop Recommendation (HF + Gradio))
+
 
