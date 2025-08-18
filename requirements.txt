@@ -1,0 +1,10 @@
+
+pandas
+numpy
+scikit-learn
+joblib
+huggingface_hub>=0.23.0
+gradio
+fastapi==0.111.0
+uvicorn
+matplotlib
