@@ -1,6 +1,4 @@
-<<<<<<< HEAD
 # AI-Crop-Recommendation
-=======
 
 # AI Crop Recommendation — Hugging Face Ready
 
@@ -87,4 +85,5 @@ python train.py --data_path data.csv --features_map '{"N":"nitrogen","P":"phosph
 Only provided keys are remapped; others keep defaults.
 
 Good luck and happy farming! 🌾
->>>>>>> 3370ce8 (Initial commit: AI Crop Recommendation (HF + Gradio))
+(Initial commit: AI Crop Recommendation (HF + Gradio))
+
