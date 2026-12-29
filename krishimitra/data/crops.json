@@ -1,0 +1,152 @@
+{
+  "status": "provisional",
+  "status_note": "No value here has been checked by ICAR, a State Agricultural University or an agronomist for this use. A named source means the value comes from that document; 'unverified' means a placeholder assumption.",
+  "sources": {
+    "ecocrop": {
+      "title": "FAO EcoCrop database (OpenCLIM CSV export): TMIN, TOPMN, TOPMX, TMAX, PHMIN, PHOPMN, PHOPMX, PHMAX, TEXT, RMIN (annual rainfall), GMIN",
+      "url": "https://github.com/OpenCLIM/ecocrop/blob/f13577f4237604b15d85d8e43741714a2d1eb2d4/EcoCrop_DB.csv"
+    },
+    "fao_water": {
+      "title": "FAO Irrigation Water Needs, Chapter 2, Table 5: seasonal crop water need (global indicative values; lower bound used)",
+      "url": "https://www.fao.org/4/s2022e/s2022e02.htm"
+    },
+    "icar_kharif_2025": {
+      "title": "ICAR Kharif Agro-Advisories for Farmers 2025, Maharashtra section",
+      "url": "https://icar.gov.in/sites/default/files/Circulars/ICAR%20En-Kharif%20Agro-Advisories%20for%20Farmers%202025.pdf"
+    },
+    "icar_rabi_2021": {
+      "title": "ICAR Rabi season Agro Advisory for Maharashtra (2021-22), Vikaspedia",
+      "url": "https://en.vikaspedia.in/viewcontent/agriculture/crop-production/tips-for-farmers/icar-agri-advisory-for-rabi-2021-22/icar-rabi-season-agro-advisory-for-maharashtra"
+    },
+    "secondary_onion": {
+      "title": "Non-official onion calendar (farmer.in). Needs confirmation from ICAR-DOGR.",
+      "url": "https://farmer.in/articles/onion-farming-guide/"
+    },
+    "unverified": {
+      "title": "Placeholder assumption with no checked source",
+      "url": null
+    }
+  },
+  "crops": [
+    {
+      "id": "soybean",
+      "name": "Soybean",
+      "temperature_c": {"min": 10, "opt_min": 20, "opt_max": 33, "max": 38, "source": "ecocrop"},
+      "ph": {"min": 4.5, "opt_min": 5.5, "opt_max": 6.5, "max": 8.4, "source": "ecocrop"},
+      "textures": {"values": ["medium"], "source": "ecocrop"},
+      "min_rainfall_mm": {"value": 450, "source": "ecocrop"},
+      "water_need_mm": {"value": 450, "source": "fao_water"},
+      "min_duration_days": {"value": 75, "source": "ecocrop"},
+      "typical_duration_days": {"value": 100, "source": "unverified"},
+      "sowing_windows": [
+        {"season": "kharif", "start": "06-15", "end": "07-15", "source": "unverified", "note": "ICAR (Marathwada) says complete before 15 July; the start date is assumed."},
+        {"season": "kharif", "region": "vidarbha", "start": "06-20", "end": "07-05", "source": "icar_kharif_2025"}
+      ]
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "temperature_c": {"min": 15, "opt_min": 22, "opt_max": 36, "max": 42, "source": "ecocrop"},
+      "ph": {"min": 5.0, "opt_min": 6.0, "opt_max": 7.5, "max": 9.5, "source": "ecocrop"},
+      "textures": {"values": ["heavy", "medium"], "source": "ecocrop"},
+      "min_rainfall_mm": {"value": 450, "source": "ecocrop"},
+      "water_need_mm": {"value": 700, "source": "fao_water"},
+      "min_duration_days": {"value": 150, "source": "ecocrop"},
+      "typical_duration_days": {"value": 170, "source": "unverified"},
+      "sowing_windows": [
+        {"season": "kharif", "start": "06-01", "end": "06-30", "source": "icar_kharif_2025", "note": "Taken from the Vidarbha and Marathwada advice."},
+        {"season": "kharif", "region": "north_maharashtra", "start": "06-15", "end": "07-07", "source": "icar_kharif_2025"}
+      ]
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "temperature_c": {"min": 5, "opt_min": 15, "opt_max": 23, "max": 27, "source": "ecocrop"},
+      "ph": {"min": 5.5, "opt_min": 6.0, "opt_max": 7.0, "max": 8.5, "source": "ecocrop"},
+      "textures": {"values": ["medium"], "source": "ecocrop"},
+      "min_rainfall_mm": {"value": 300, "source": "ecocrop"},
+      "water_need_mm": {"value": 450, "source": "fao_water"},
+      "min_duration_days": {"value": 90, "source": "ecocrop"},
+      "typical_duration_days": {"value": 120, "source": "unverified"},
+      "sowing_windows": [
+        {"season": "rabi", "water": "irrigated", "start": "11-01", "end": "12-15", "source": "icar_rabi_2021", "note": "After 15 November counts as late sowing."},
+        {"season": "rabi", "water": "rainfed", "start": "10-01", "end": "10-15", "source": "icar_rabi_2021"}
+      ]
+    },
+    {
+      "id": "chickpea",
+      "name": "Chickpea",
+      "temperature_c": {"min": 7, "opt_min": 15, "opt_max": 29, "max": 35, "source": "ecocrop"},
+      "ph": {"min": 4.7, "opt_min": 6.0, "opt_max": 8.5, "max": 9.5, "source": "ecocrop"},
+      "textures": {"values": ["heavy", "medium"], "source": "ecocrop"},
+      "min_rainfall_mm": {"value": 300, "source": "ecocrop"},
+      "water_need_mm": {"value": 350, "source": "unverified"},
+      "min_duration_days": {"value": 90, "source": "ecocrop"},
+      "typical_duration_days": {"value": 110, "source": "unverified"},
+      "sowing_windows": [
+        {"season": "rabi", "water": "irrigated", "start": "10-25", "end": "11-07", "source": "icar_rabi_2021"},
+        {"season": "rabi", "water": "rainfed", "start": "10-01", "end": "10-15", "source": "icar_rabi_2021"}
+      ]
+    },
+    {
+      "id": "pigeon_pea",
+      "name": "Pigeon pea",
+      "temperature_c": {"min": 10, "opt_min": 18, "opt_max": 38, "max": 45, "source": "ecocrop"},
+      "ph": {"min": 4.5, "opt_min": 5.0, "opt_max": 7.0, "max": 8.4, "source": "ecocrop"},
+      "textures": {"values": ["medium", "light"], "source": "ecocrop"},
+      "min_rainfall_mm": {"value": 400, "source": "ecocrop"},
+      "water_need_mm": {"value": 500, "source": "unverified"},
+      "min_duration_days": {"value": 90, "source": "ecocrop"},
+      "typical_duration_days": {"value": 165, "source": "unverified"},
+      "sowing_windows": [
+        {"season": "kharif", "start": "06-01", "end": "07-15", "source": "icar_kharif_2025"},
+        {"season": "kharif", "region": "north_maharashtra", "start": "06-01", "end": "07-07", "source": "icar_kharif_2025"}
+      ]
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "temperature_c": {"min": 4, "opt_min": 12, "opt_max": 25, "max": 30, "source": "ecocrop"},
+      "ph": {"min": 4.3, "opt_min": 6.0, "opt_max": 7.0, "max": 8.3, "source": "ecocrop"},
+      "textures": {"values": ["medium"], "source": "ecocrop"},
+      "min_rainfall_mm": {"value": 300, "source": "ecocrop"},
+      "water_need_mm": {"value": 350, "source": "fao_water"},
+      "min_duration_days": {"value": 85, "source": "ecocrop"},
+      "typical_duration_days": {"value": 120, "source": "secondary_onion"},
+      "uses_residual_moisture": false,
+      "sowing_windows": [
+        {"season": "kharif", "start": "07-01", "end": "08-31", "source": "secondary_onion", "note": "Transplanting window, not nursery sowing."},
+        {"season": "rabi", "start": "12-01", "end": "01-31", "source": "secondary_onion", "note": "Transplanting window, not nursery sowing."}
+      ]
+    },
+    {
+      "id": "maize",
+      "name": "Maize",
+      "temperature_c": {"min": 10, "opt_min": 18, "opt_max": 33, "max": 47, "source": "ecocrop"},
+      "ph": {"min": 4.5, "opt_min": 5.0, "opt_max": 7.0, "max": 8.5, "source": "ecocrop"},
+      "textures": {"values": ["medium"], "source": "ecocrop"},
+      "min_rainfall_mm": {"value": 400, "source": "ecocrop"},
+      "water_need_mm": {"value": 500, "source": "fao_water"},
+      "min_duration_days": {"value": 65, "source": "ecocrop"},
+      "typical_duration_days": {"value": 105, "source": "unverified"},
+      "sowing_windows": [
+        {"season": "kharif", "start": "06-15", "end": "07-15", "source": "icar_kharif_2025"},
+        {"season": "kharif", "region": "vidarbha", "start": "06-15", "end": "07-07", "source": "icar_kharif_2025"}
+      ]
+    },
+    {
+      "id": "pearl_millet",
+      "name": "Pearl millet",
+      "temperature_c": {"min": 12, "opt_min": 25, "opt_max": 35, "max": 40, "source": "ecocrop"},
+      "ph": {"min": 4.5, "opt_min": 5.0, "opt_max": 6.5, "max": 8.3, "source": "ecocrop"},
+      "textures": {"values": ["medium", "light"], "source": "ecocrop"},
+      "min_rainfall_mm": {"value": 200, "source": "ecocrop"},
+      "water_need_mm": {"value": 450, "source": "fao_water"},
+      "min_duration_days": {"value": 60, "source": "ecocrop"},
+      "typical_duration_days": {"value": 85, "source": "unverified"},
+      "sowing_windows": [
+        {"season": "kharif", "start": "06-15", "end": "07-15", "source": "unverified"}
+      ]
+    }
+  ]
+}

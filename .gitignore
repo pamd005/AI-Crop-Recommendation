@@ -7,3 +7,5 @@ artifacts/
 *.png
 *.joblib
 *.pkl
+node_modules/
+frontend/dist/

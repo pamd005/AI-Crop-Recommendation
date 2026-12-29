@@ -1,0 +1,10 @@
+{
+  "coordinate_source": "Open-Meteo geocoding API (district headquarters town)",
+  "districts": {
+    "pune": {"name": "Pune", "latitude": 18.51957, "longitude": 73.85535, "region": "western_maharashtra"},
+    "nashik": {"name": "Nashik", "latitude": 19.99727, "longitude": 73.79096, "region": "north_maharashtra"},
+    "ahilyanagar": {"name": "Ahilyanagar (Ahmednagar)", "latitude": 19.09457, "longitude": 74.73843, "region": "western_maharashtra"},
+    "solapur": {"name": "Solapur", "latitude": 17.67152, "longitude": 75.91044, "region": "western_maharashtra"},
+    "nagpur": {"name": "Nagpur", "latitude": 21.14631, "longitude": 79.08491, "region": "vidarbha"}
+  }
+}
