@@ -1,4 +1,4 @@
-# AI Crop Recommendation (KrishiMitra AI)
+# AI Crop Recommendation (KrishiMitra AI - https://ai-crop-recommendation-vjaq.onrender.com/) 
 
 This repository contains two parts:
 
